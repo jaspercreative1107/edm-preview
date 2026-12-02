@@ -386,7 +386,49 @@ p{text-wrap:pretty}
 @media (max-width:860px){.split{grid-template-columns:1fr}.split__kop{position:static}}
 @media (max-width:560px){.beloftes--3{grid-template-columns:1fr}}
 
-.garantie{font-size:var(--fs-small);font-weight:600}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-weight:600}
+.checks li{display:flex;align-items:center;gap:.7rem}
+.checks svg{width:1.2em;height:1.2em;flex:none;color:var(--violet-soft)}
+
+/* les-check: quiz die opent vanuit elke knop "Check welke les bij jou past" */
+html:has(.quiz[open]){overflow:hidden}
+.quiz{width:min(100% - 2rem,38rem);max-height:min(100dvh - 2rem,46rem);padding:0;border:1px solid var(--ink-line);border-radius:3px;background:var(--ink);color:var(--paper);overflow:auto}
+.quiz::backdrop{background:rgba(15,13,19,.84)}
+.quiz__in{display:grid;gap:1.5rem;padding:1rem clamp(1.25rem,4vw,2.5rem) clamp(1.75rem,4vw,2.5rem)}
+.quiz__top{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:2.75rem}
+.quiz__stap{font-size:var(--fs-small);font-weight:600}
+.quiz__terug,.quiz__sluit{background:none;border:0;padding:.6rem;display:inline-flex;align-items:center;gap:.4rem;font-size:var(--fs-small);font-weight:600}
+.quiz__terug{margin-left:-.6rem}
+.quiz__terug[hidden]{display:inline-flex;visibility:hidden}
+.quiz__sluit{margin-right:-.6rem}
+.quiz__top svg{width:1.25rem;height:1.25rem}
+.quiz__balk{height:3px;background:var(--ink-line)}
+.quiz__balk span{display:block;height:100%;background:var(--violet-soft);transform-origin:0 50%;transform:scaleX(var(--p,0));transition:transform .5s var(--ease)}
+.quiz__body{display:grid;gap:1.25rem;outline:0}
+.quiz__body.is-nieuw{animation:quiz-in .5s var(--ease)}
+@keyframes quiz-in{from{opacity:0;transform:translateY(.75rem)}}
+.quiz__opties{display:grid;gap:.6rem}
+.quiz__optie{display:flex;justify-content:space-between;align-items:center;gap:1rem;width:100%;text-align:left;padding:1.1rem 1.25rem;background:var(--ink-2);border:1.5px solid var(--ink-line);border-radius:3px;font-weight:650;transition:border-color .25s,background-color .25s,color .25s,transform .2s var(--ease)}
+.quiz__optie:hover{border-color:var(--violet-soft)}
+.quiz__optie:active{transform:scale(.98)}
+.quiz__optie[aria-pressed="true"]{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.quiz__optie svg{width:1.15em;height:1.15em;flex:none}
+.quiz__form{display:grid;gap:1.1rem}
+.quiz__veld{display:grid;gap:.45rem}
+.quiz__veld label{font-size:var(--fs-small);font-weight:600}
+.quiz__veld input{font:inherit;color:var(--paper);background:var(--ink-2);border:1.5px solid var(--ink-line);border-radius:3px;padding:.95rem 1rem;width:100%}
+.quiz__veld input[aria-invalid="true"]{border-color:var(--amber)}
+.quiz__fout{font-size:var(--fs-small);font-weight:600;color:var(--amber)}
+.quiz__klein{font-size:var(--fs-small)}
+.quiz__klein a{text-decoration-thickness:1.5px;text-underline-offset:.25em}
+.quiz__form .btn{justify-self:start}
+.quiz__les{border-left:2px solid var(--violet-soft);padding-left:1.25rem;display:grid;gap:.35rem}
+.quiz__les p:first-child{font-family:var(--display);font-weight:700;font-size:var(--fs-h3);letter-spacing:-.015em;line-height:1.1}
+.quiz__acties{display:flex;flex-wrap:wrap;gap:.9rem 1.5rem;align-items:center}
+@media (max-width:560px){
+  .quiz{width:100%;max-width:none;height:100dvh;max-height:none;margin:0;border:0;border-radius:0}
+  .quiz__form .btn,.quiz__acties .btn{width:100%;justify-content:space-between}
+}
 
 /* vaste knop op mobiel */
 .sticky-cta{display:none}
@@ -518,13 +560,17 @@ p{text-wrap:pretty}
     <div class="hero__copy">
       <h1>Dansschool in Hoogeveen</h1>
       <p class="lead">Op zoek naar een dansschool in Hoogeveen waar plezier, groei en energie samenkomen? Bij Euphoria Dance Movement ontdek je danslessen die méér doen dan alleen technieken aanleren. Hier dans je met hart én glimlach, onder begeleiding van danseres Anne-Roos Jutstra.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Je eerste les is gratis</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>14 dagen geld-terug-garantie</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Voor elk niveau, vanaf 6 jaar</li>
+      </ul>
       <div class="hero__actions">
         <a class="btn btn--light" href="#rooster" data-event="cta_click" data-cta="les_check" data-plek="hero">Check welke les bij jou past
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
         <a class="btn btn--ghost" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="book_trial_click" data-method="proefles_boeken" data-plek="hero">Plan je gratis proefles</a>
       </div>
-      <p class="garantie">Je eerste les is gratis. Daarna 14 dagen geld-terug-garantie.</p>
       <dl class="stats">
         <div><dt>14K+</dt><dd>volgers</dd></div>
         <div><dt>12+ jaar</dt><dd>ervaring</dd></div>
@@ -982,6 +1028,22 @@ p{text-wrap:pretty}
   </div>
 </footer>
 
+<dialog class="quiz" id="les-check" aria-labelledby="quiz-kop">
+  <div class="quiz__in">
+    <div class="quiz__top">
+      <button class="quiz__terug" type="button" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Vorige
+      </button>
+      <p class="quiz__stap" aria-live="polite"></p>
+      <button class="quiz__sluit" type="button" aria-label="Sluiten">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+    <div class="quiz__balk" aria-hidden="true"><span></span></div>
+    <div class="quiz__body" tabindex="-1"></div>
+  </div>
+</dialog>
+
 <div class="sticky-cta">
   <a class="btn btn--light" href="#rooster" data-event="cta_click" data-cta="les_check" data-plek="vaste_knop">Check welke les bij jou past
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -1124,6 +1186,195 @@ p{text-wrap:pretty}
   } else {
     $$('.reveal').forEach((el) => el.classList.add('is-in'));
   }
+})();
+</script>
+<script>
+/* Les-check: drie vragen, gegevens achterlaten, daarna de les die past.
+   De lestijden komen uit het rooster op de pagina, zodat ze op één plek staan. */
+(() => {
+  const dlg = document.getElementById('les-check');
+  if (!dlg || !dlg.showModal) return;
+
+  // Waar de aanvragen naartoe gaan. Leeg = testversie: er wordt niets verstuurd.
+  const LEAD_ENDPOINT = '';
+  const TRAININ = 'https://euphoriadancemovement.trainin.app/checkout/PQORXJ';
+  const PIJL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+  const body = dlg.querySelector('.quiz__body');
+  const stapEl = dlg.querySelector('.quiz__stap');
+  const terug = dlg.querySelector('.quiz__terug');
+  const balk = dlg.querySelector('.quiz__balk span');
+  const push = (o) => (window.dataLayer = window.dataLayer || []).push(o);
+
+  const vragen = [
+    { id: 'wie', kop: () => 'Voor wie zoek je een les?',
+      opties: () => [['zelf', 'Voor mezelf'], ['kind', 'Voor mijn kind']] },
+    { id: 'leeftijd', kop: (a) => a.wie === 'kind' ? 'Hoe oud is je kind?' : 'Hoe oud ben je?',
+      opties: (a) => a.wie === 'kind'
+        ? [['kids', '6 t/m 11 jaar'], ['tiener', '12 t/m 17 jaar']]
+        : [['tiener', 'Jonger dan 18'], ['jong', '18 t/m 25 jaar'], ['midden', '26 t/m 29 jaar'], ['dertig', '30 jaar of ouder']] },
+    { id: 'ervaring', kop: (a) => a.wie === 'kind' ? 'Heeft je kind al eens gedanst?' : 'Heb je al eens gedanst?',
+      opties: () => [['nooit', 'Nog nooit'], ['beetje', 'Een beetje'], ['veel', 'Ja, al een paar jaar']] }
+  ];
+  const STAPPEN = vragen.length + 2;
+
+  const kies = (a) => {
+    if (a.leeftijd === 'kids') return ['Jong Flow kids', 'TikTok DanceClass'];
+    if (a.leeftijd === 'dertig') return a.ervaring === 'veel' ? ['Moderne dans', 'TikTok DanceClass'] : ['30+ beginners', 'TikTok DanceClass'];
+    if (a.ervaring === 'veel') return a.leeftijd === 'midden' ? ['Moderne dans', 'TikTok DanceClass'] : ['Intermediate/Advanced', 'Moderne dans'];
+    return ['Beginners', 'TikTok DanceClass'];
+  };
+  const les = (naam) => {
+    const rij = [...document.querySelectorAll('.les')].find((r) => r.dataset.les === naam);
+    if (!rij) return { naam, dag: '', tijd: '', voor: '' };
+    const info = rij.querySelector('.les__info').textContent.replace(naam, '').trim();
+    return { naam, dag: rij.querySelector('.les__dag').textContent.trim(), tijd: rij.querySelector('.les__tijd').textContent.trim(), voor: info };
+  };
+
+  let a = {}, i = 0, plek = '', klaar = false;
+
+  const el = (tag, cls, tekst) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (tekst != null) n.textContent = tekst;
+    return n;
+  };
+  const toon = (label, ...kinderen) => {
+    body.replaceChildren(...kinderen);
+    stapEl.textContent = label;
+    terug.hidden = i === 0 || klaar;
+    balk.style.setProperty('--p', ((i + 1) / STAPPEN).toFixed(3));
+    body.classList.remove('is-nieuw'); void body.offsetWidth; body.classList.add('is-nieuw');
+    dlg.scrollTop = 0;
+    body.focus({ preventScroll: true });
+  };
+
+  const vraag = () => {
+    const v = vragen[i];
+    const kop = el('h2', '', v.kop(a)); kop.id = 'quiz-kop';
+    const lijst = el('div', 'quiz__opties');
+    v.opties(a).forEach(([waarde, tekst]) => {
+      const b = el('button', 'quiz__optie');
+      b.type = 'button';
+      b.append(el('span', '', tekst));
+      b.insertAdjacentHTML('beforeend', PIJL);
+      b.setAttribute('aria-pressed', a[v.id] === waarde);
+      b.addEventListener('click', () => {
+        if (a[v.id] !== waarde && v.id === 'wie') delete a.leeftijd;
+        a[v.id] = waarde;
+        push({ event: 'quiz_step', quiz: 'les_check', stap: i + 1, vraag: v.id, antwoord: waarde });
+        i++; render();
+      });
+      lijst.append(b);
+    });
+    toon(`Vraag ${i + 1} van ${vragen.length}`, kop, lijst);
+  };
+
+  const veld = (id, label, type, autocomplete, inputmode) => {
+    const wrap = el('div', 'quiz__veld');
+    const l = el('label', '', label); l.htmlFor = id;
+    const inp = el('input'); inp.id = id; inp.name = id; inp.type = type; inp.autocomplete = autocomplete; inp.required = true;
+    if (inputmode) inp.inputMode = inputmode;
+    const fout = el('p', 'quiz__fout'); fout.id = id + '-fout'; fout.hidden = true;
+    inp.setAttribute('aria-describedby', fout.id);
+    inp.addEventListener('input', () => { inp.removeAttribute('aria-invalid'); fout.hidden = true; });
+    wrap.append(l, inp, fout);
+    return { wrap, inp, fout };
+  };
+  const meld = (v, tekst) => { v.inp.setAttribute('aria-invalid', 'true'); v.fout.textContent = tekst; v.fout.hidden = false; };
+
+  const gegevens = () => {
+    const kop = el('h2', '', 'We hebben je les gevonden'); kop.id = 'quiz-kop';
+    const uitleg = el('p', '', a.wie === 'kind'
+      ? 'Waar mag Anne-Roos de les van je kind en de gratis proefles naartoe sturen?'
+      : 'Waar mag Anne-Roos je les en je gratis proefles naartoe sturen?');
+    const form = el('form', 'quiz__form'); form.noValidate = true;
+    const naam = veld('quiz-naam', 'Je voornaam', 'text', 'given-name');
+    const tel = veld('quiz-tel', 'Je 06-nummer', 'tel', 'tel', 'tel');
+    if (a.naam) naam.inp.value = a.naam;
+    if (a.telefoon) tel.inp.value = a.telefoon;
+    const knop = el('button', 'btn btn--light'); knop.type = 'submit';
+    knop.append(el('span', '', 'Laat mijn les zien')); knop.insertAdjacentHTML('beforeend', PIJL);
+    const status = el('p', 'quiz__fout'); status.hidden = true; status.setAttribute('role', 'alert');
+    const klein = el('p', 'quiz__klein');
+    klein.append('Met je gegevens plannen we je proefles. Lees de ');
+    const privacy = el('a', '', 'privacyverklaring'); privacy.href = 'https://euphoriadancemovement.nl/privacy-verklaring/'; privacy.target = '_blank'; privacy.rel = 'noopener';
+    klein.append(privacy, '.');
+    form.append(naam.wrap, tel.wrap, knop, status, klein);
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const n = naam.inp.value.trim();
+      const t = tel.inp.value.replace(/[\s\-().]/g, '');
+      let goed = true;
+      if (!/^(\+31|0031|0)[1-9]\d{8}$/.test(t)) { meld(tel, 'Vul een telefoonnummer van 10 cijfers in, bijvoorbeeld 06 12345678.'); tel.inp.focus(); goed = false; }
+      if (n.length < 2) { meld(naam, 'Vul je voornaam in.'); naam.inp.focus(); goed = false; }
+      if (!goed) return;
+      a.naam = n; a.telefoon = t;
+      const [eerste, tweede] = kies(a);
+      status.hidden = true;
+      knop.disabled = true; knop.firstChild.textContent = 'Even geduld';
+      try {
+        if (LEAD_ENDPOINT) {
+          const r = await fetch(LEAD_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ voornaam: n, telefoon: t, voor: a.wie, leeftijd: a.leeftijd, ervaring: a.ervaring, les: eerste, alternatief: tweede, pagina: 'dansschool-hoogeveen', knop: plek })
+          });
+          if (!r.ok) throw new Error(r.status);
+        }
+        // Geen naam of nummer in de dataLayer, alleen de uitkomst
+        push({ event: 'generate_lead', form_id: 'les_check', lead_source: plek, les: eerste, page_type: 'dansschool-hoogeveen' });
+        klaar = true; i++; render();
+      } catch (err) {
+        knop.disabled = false; knop.firstChild.textContent = 'Laat mijn les zien';
+        status.textContent = 'Versturen lukt nu niet. Probeer het opnieuw of mail naar euphoriadance.m@gmail.com.';
+        status.hidden = false;
+      }
+    });
+    toon('Bijna klaar', kop, uitleg, form);
+    naam.inp.focus({ preventScroll: true });
+  };
+
+  const uitslag = () => {
+    const [eerste, tweede] = kies(a).map(les);
+    const kop = el('h2', '', `${a.naam}, dit is ${a.wie === 'kind' ? 'de les voor je kind' : 'jouw les'}`); kop.id = 'quiz-kop';
+    const blok = el('div', 'quiz__les');
+    blok.append(el('p', '', eerste.naam), el('p', '', `${eerste.dag} ${eerste.tijd}`), el('p', 'quiz__klein', eerste.voor));
+    const tot = tweede.tijd.replace(' – ', ' tot ');
+    const tweedeP = el('p', '', eerste.dag === tweede.dag
+      ? `Zin in een tweede les? ${tweede.naam} is dezelfde avond van ${tot}.`
+      : `Komt ${eerste.dag.toLowerCase()} niet uit? ${tweede.naam} is op ${tweede.dag.toLowerCase()} van ${tot}.`);
+    const belofte = el('p', '', 'De eerste les is gratis. Anne-Roos stuurt je een bericht om hem in te plannen.');
+    const acties = el('div', 'quiz__acties');
+    const plan = el('a', 'btn btn--light');
+    plan.href = TRAININ; plan.target = '_blank'; plan.rel = 'noopener';
+    plan.dataset.event = 'book_trial_click'; plan.dataset.method = 'proefles_boeken'; plan.dataset.plek = 'les_check';
+    plan.append(el('span', '', 'Plan je gratis proefles')); plan.insertAdjacentHTML('beforeend', PIJL);
+    const rooster = el('a', 'link', 'Bekijk het hele rooster'); rooster.href = '#rooster';
+    rooster.addEventListener('click', () => dlg.close());
+    acties.append(plan, rooster);
+    const delen = [kop, blok, tweedeP, belofte, acties];
+    if (!LEAD_ENDPOINT) delen.push(el('p', 'quiz__klein', 'Testversie: je gegevens zijn niet verstuurd.'));
+    push({ event: 'quiz_result', quiz: 'les_check', les: eerste.naam });
+    toon('Jouw les', ...delen);
+  };
+
+  const render = () => (i < vragen.length ? vraag() : i === vragen.length ? gegevens() : uitslag());
+
+  document.addEventListener('click', (e) => {
+    const knop = e.target.closest('[data-cta="les_check"]');
+    if (!knop) return;
+    e.preventDefault();
+    a = {}; i = 0; klaar = false; plek = knop.dataset.plek || '';
+    dlg.showModal();
+    push({ event: 'quiz_start', quiz: 'les_check', link_location: plek });
+    render();
+  });
+  terug.addEventListener('click', () => { if (i > 0 && !klaar) { i--; render(); } });
+  dlg.querySelector('.quiz__sluit').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('close', () => { if (!klaar) push({ event: 'quiz_close', quiz: 'les_check', stap: i + 1 }); });
 })();
 </script>
 </body>
