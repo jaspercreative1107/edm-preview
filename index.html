@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dansschool Hoogeveen | Afro, hiphop en moderne dans | Euphoria</title>
+<title>Dansschool in Hoogeveen | Moderne dansschool</title>
 <meta name="description" content="Dansles in Hoogeveen voor kids vanaf 6 jaar, tieners en 30-plussers. Afro, hiphop en moderne dans van danseres Anne-Roos Jutstra. Je eerste les is gratis.">
 <!-- Testversie: niet laten indexeren. Bij livegang deze regel weghalen. -->
 <meta name="robots" content="noindex, nofollow">
@@ -284,7 +284,6 @@ p{text-wrap:pretty}
 .wie{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--ink)}
 .wie>div{padding:2.25rem 2.5rem 2.5rem 0;display:grid;gap:.9rem;align-content:start}
 .wie>div+div{padding-left:2.5rem;padding-right:0;border-left:1px solid var(--paper-line)}
-.wie h3{font-size:var(--fs-h2)}
 .beloftes{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--paper-line);border-bottom:1.5px solid var(--ink)}
 .beloftes li{padding:1.5rem 1.5rem 1.6rem 0;font-weight:650;line-height:1.35}
 .beloftes li+li{padding-left:1.5rem;border-left:1px solid var(--paper-line)}
@@ -363,6 +362,28 @@ p{text-wrap:pretty}
 .site-footer__bot{display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:space-between;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--ink-line);font-size:var(--fs-small)}
 .site-footer__bot ul{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem}
 .site-footer__bot li{margin:0}
+
+/* opbouw van de originele pagina */
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,5.5rem);align-items:start}
+.split__kop{position:sticky;top:7rem;display:grid;gap:1.75rem;justify-items:start}
+.split .stappen{margin-top:0}
+.redenen{border-top:1.5px solid var(--ink)}
+.redenen li{display:grid;gap:.35rem;padding:1.35rem 0;border-bottom:1px solid var(--paper-line)}
+.kolom{display:grid;gap:1.4rem;justify-items:start;align-content:start}
+.kolom .feiten{width:100%}
+.staand{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.wie h3{font-size:var(--fs-h3)}
+.wie__na{font-weight:700;padding:1.5rem 0 0;border-top:1px solid var(--paper-line)}
+.beloftes--3{grid-template-columns:repeat(3,1fr);border-top:0}
+.cta-rij{margin-top:clamp(2rem,4vw,3rem)}
+.on-paper .quote{border-left-color:var(--violet)}
+.ar__foto figcaption{margin-top:.75rem;font-size:var(--fs-small);font-weight:550}
+.prive address{font-style:normal;font-weight:600}
+.prive .feiten,.prive .feiten li{border-color:var(--ink-line)}
+.prive .feiten li{font-size:var(--fs-small)}
+@media (max-width:1020px){.beloftes--3{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){.split{grid-template-columns:1fr}.split__kop{position:static}}
+@media (max-width:560px){.beloftes--3{grid-template-columns:1fr}}
 
 /* vaste knop op mobiel */
 .sticky-cta{display:none}
@@ -461,7 +482,7 @@ p{text-wrap:pretty}
       <a href="#stijlen">Dansstijlen</a>
       <a href="#tarieven">Tarieven</a>
       <a href="#studio">De studio</a>
-      <a href="#anne-roos">Anne-Roos</a>
+      <a href="#verhaal">Anne-Roos</a>
       <a class="btn btn--light" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="header">Gratis proefles
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
@@ -480,9 +501,9 @@ p{text-wrap:pretty}
   <a href="#stijlen">Dansstijlen</a>
   <a href="#tarieven">Tarieven</a>
   <a href="#studio">De studio</a>
-  <a href="#anne-roos">Anne-Roos</a>
+  <a href="#verhaal">Anne-Roos</a>
   <a href="https://euphoriadancemovement.nl/dansfeestjes-and-events/">Feestjes en events</a>
-  <a class="btn btn--light" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="mobiel_menu">Boek je gratis proefles
+  <a class="btn btn--light" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="mobiel_menu">Vraag nu je gratis proefles aan
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
   </a>
 </div>
@@ -493,17 +514,17 @@ p{text-wrap:pretty}
   <section class="hero on-ink" data-spot data-spot-x=".5" data-spot-y=".42">
     <div class="hero__copy">
       <h1>Dansschool in Hoogeveen</h1>
-      <p class="lead">Afro, hiphop en moderne dans van Anne-Roos Jutstra. Zij danste met Ronnie Flex, Broederliefde en Maan en geeft nu les in haar eigen studio aan de A.G. Bellstraat. Voor kids vanaf 6 jaar, tieners en 30-plussers. Je eerste les is gratis.</p>
+      <p class="lead">Op zoek naar een dansschool in Hoogeveen waar plezier, groei en energie samenkomen? Bij Euphoria Dance Movement ontdek je danslessen die méér doen dan alleen technieken aanleren. Hier dans je met hart én glimlach, onder begeleiding van danseres Anne-Roos Jutstra.</p>
       <div class="hero__actions">
-        <a class="btn btn--light" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="hero">Boek je gratis proefles
+        <a class="btn btn--light" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="hero">Vraag nu je gratis proefles aan
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
         <a class="btn btn--ghost" href="#rooster">Bekijk het rooster</a>
       </div>
       <dl class="stats">
-        <div><dt>12+ jaar</dt><dd>danservaring</dd></div>
+        <div><dt>14K+</dt><dd>volgers</dd></div>
+        <div><dt>12+ jaar</dt><dd>ervaring</dd></div>
         <div><dt>70+</dt><dd>optredens</dd></div>
-        <div><dt>14K+</dt><dd>volgers op Instagram</dd></div>
       </dl>
     </div>
     <div class="hero__stage" aria-hidden="true">
@@ -528,12 +549,222 @@ p{text-wrap:pretty}
     </div>
   </section>
 
-  <!-- Rooster -->
+  <!-- Shows -->
+  <section class="section on-paper" id="shows">
+    <div class="wrap shows__head reveal">
+      <div>
+        <h2>Dans diverse shows samen met Euphoria Dance Movement</h2>
+        <p class="lead">Met de groep sta je op podia, pleinen en evenementen. Wil je dat ook?</p>
+      </div>
+      <a class="btn btn--dark" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="shows">Vraag nu je gratis proefles aan
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+    </div>
+    <div class="gallery" tabindex="0" aria-label="Foto's van optredens, scroll opzij voor meer">
+      <figure><img src="img/show-straat.webp" width="1400" height="934" loading="lazy" alt="Leerlingen van Euphoria dansen in een rij tijdens een optreden op een plein"><figcaption>Optreden met de leerlingen in het centrum</figcaption></figure>
+      <figure><img src="img/show-podium.webp" width="1200" height="793" loading="lazy" alt="Danseressen op een podium met gekleurd licht en publiek op de voorgrond"><figcaption>Op het podium, met publiek in de zaal</figcaption></figure>
+      <figure><img src="img/flashmob.webp" width="1400" height="934" loading="lazy" alt="Grote groep dansers in witte shirts midden in een winkelstraat"><figcaption>Met de hele groep de straat op</figcaption></figure>
+      <figure><img src="img/show-team.webp" width="1400" height="788" loading="lazy" alt="Het team van Euphoria zit op een trap tussen twee banners van de dansschool"><figcaption>Het team voor een optreden</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- Waarom -->
+  <section class="section on-paper" id="waarom" style="padding-top:0">
+    <div class="wrap split">
+      <div class="split__kop reveal">
+        <h2>Waarom kiezen voor Euphoria Dance Movement?</h2>
+        <a class="btn btn--dark" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="waarom">Vraag nu je gratis proefles aan
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <ul class="redenen reveal" style="--i:1">
+        <li><h3>Professionele studio in Hoogeveen</h3><p>Met spiegelwanden en muziek, aan de A.G. Bellstraat.</p></li>
+        <li><h3>Docent Anne-Roos Jutstra</h3><p>Ervaring met Broederliefde, Ronnie Flex en WK- en EK-evenementen.</p></li>
+        <li><h3>Glimlachgarantie</h3><p>Dansplezier staat altijd op 1, techniek volgt vanzelf.</p></li>
+        <li><h3>Kleine groepen en persoonlijke aandacht</h3><p>Voel je veilig om te groeien.</p></li>
+        <li><h3>Gratis proefles</h3><p>Ervaar de vibe eerst zelf.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Video -->
+  <section class="section on-ink" id="video">
+    <div class="wrap opbouw">
+      <div class="reveal">
+        <div class="video" data-video="FligvkKd5aU">
+          <button class="video__btn" type="button" aria-label="Speel de video van Anne-Roos af (YouTube)">
+            <img src="img/video-poster.webp" width="1280" height="720" loading="lazy" alt="Anne-Roos staat met haar arm omhoog in de dansstudio met houten vloer en spiegelwand">
+            <span class="video__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+          </button>
+        </div>
+        <p class="video__cap">De video speelt af via YouTube.</p>
+      </div>
+      <div class="kolom reveal" style="--i:1">
+        <h2>Wat je kunt verwachten</h2>
+        <p class="lead">Bekijk in de video kort hoe ik mijn passie tot leven heb gebracht.</p>
+        <blockquote class="quote">
+          <p>Dans is voor mij vrijheid, passie en verbinding. Dat gevoel wil ik met iedereen delen.</p>
+          <cite>Anne-Roos Jutstra</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Het verhaal -->
+  <section class="section on-paper" id="verhaal">
+    <div class="wrap ar">
+      <figure class="ar__foto reveal">
+        <img src="img/anne-roos.webp" width="900" height="1084" loading="lazy" alt="Portret van Anne-Roos Jutstra, oprichter van Euphoria Dance Movement">
+        <figcaption>Anne-Roos Jutstra, oprichter. Sinds 2025 in Hoogeveen.</figcaption>
+      </figure>
+      <div class="ar__txt reveal" style="--i:1">
+        <h2>Het verhaal achter Euphoria Dance Movement</h2>
+        <p class="lead">Euphoria Dance Movement is opgericht door de 20-jarige danseres Anne-Roos Jutstra. Vanaf haar kindertijd leeft zij voor dans en nu deelt ze haar passie in haar eigen studio in Hoogeveen.</p>
+        <p>Met optredens voor onder anderen Vincent Vianen, Frenna en het koninklijk paar en shows op grote evenementen zoals het EK schaatsen brengt Anne-Roos echte podiumervaring mee naar haar lessen.</p>
+        <p>Haar missie: topkwaliteit danslessen bereikbaar maken, niet alleen in de Randstad maar ook in Hoogeveen. Iedereen met passie voor dans krijgt hier de kans om te groeien, ongeacht niveau of achtergrond.</p>
+        <blockquote class="quote">
+          <p>Bij Euphoria dans je met hart en ziel én onder professionele begeleiding.</p>
+        </blockquote>
+        <p><a class="link" href="https://euphoriadancemovement.nl/over-anne-roos/">Lees meer over Anne-Roos
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dansstijlen -->
+  <section class="section on-paper" id="stijlen" style="padding-top:0">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <h2>De dansstijlen bij Euphoria Dance Movement</h2>
+        <p class="lead">Anne-Roos is gespecialiseerd in afro, hiphop en moderne dans, maar heeft ervaring in nog veel meer dansstijlen.</p>
+      </div>
+      <div class="stijlen">
+        <article class="stijl stijl--afro reveal">
+          <img src="img/afro.webp" width="1100" height="733" loading="lazy" alt="Jonge dansers springen tijdens een afro-optreden op het podium">
+          <div class="stijl__txt">
+            <h3>Afro Dance</h3>
+            <p>Voel de kracht van Afrikaanse ritmes en beats. Afro Dance is expressief, dynamisch en vol vrijheid, voor wie houdt van flow en power.</p>
+          </div>
+        </article>
+        <article class="stijl stijl--hiphop reveal" style="--i:1">
+          <img src="img/hiphop.webp" width="1200" height="800" loading="lazy" alt="Drie danseressen van Euphoria dansen hiphop tijdens een optreden op straat">
+          <div class="stijl__txt">
+            <h3>Hip Hop</h3>
+            <p>Leer de basis en finesse van hiphop, van footwork tot freestyle. Voor wie een eigen stijl wil ontwikkelen.</p>
+          </div>
+        </article>
+        <article class="stijl reveal" style="--i:2">
+          <img src="img/modern.webp" width="900" height="1125" loading="lazy" alt="Anne-Roos buigt achterover in een moderne dansbeweging">
+          <div class="stijl__txt">
+            <h3>Moderne Dans</h3>
+            <p>Ontdek hoe je gevoelens vertaalt naar dans. Je werkt aan techniek en expressie en leert krachtig en kwetsbaar tegelijk te zijn op de vloer.</p>
+          </div>
+        </article>
+        <a class="stijl reveal" style="--i:3" href="#privelessen">
+          <img src="img/prive.webp" width="900" height="1125" loading="lazy" alt="Danseres alleen op een donkere dansvloer">
+          <div class="stijl__txt">
+            <h3>Privéles</h3>
+            <p>Focus op jouw stijl, techniek en performance, één op één met Anne-Roos.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voor wie -->
+  <section class="section on-paper" id="voor-wie" style="padding-top:0">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <h2>Voor wie is Euphoria Dance Movement Hoogeveen geschikt?</h2>
+      </div>
+      <div class="wie reveal">
+        <div>
+          <h3>Het Podiumbeest</h3>
+          <p class="lead">Honger naar spotlights, drive om te groeien en altijd bezig met nieuwe moves.</p>
+        </div>
+        <div>
+          <h3>De Stille Groeier</h3>
+          <p class="lead">Introvert, dromend van de dansvloer en op zoek naar een veilige plek om te stralen.</p>
+        </div>
+      </div>
+      <p class="wie__na reveal">Beide dansers vinden hier</p>
+      <ul class="beloftes beloftes--3 reveal">
+        <li>Een zero-judgement zone</li>
+        <li>Een hechte girl-squad</li>
+        <li>Persoonlijke coaching met oprechte complimenten</li>
+      </ul>
+      <p class="cta-rij reveal"><a class="btn btn--dark" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="voor_wie">Vraag nu je gratis proefles aan
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a></p>
+    </div>
+  </section>
+
+  <!-- Aanbevolen -->
+  <section class="section on-ink" id="aanbevolen">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <h2>Aanbevolen door BN'ers &amp; bekende choreografen</h2>
+        <p class="lead">Anne-Roos is opgeleid door Petit Afro, de danser met 420,4 miljoen views en 2,38 miljoen abonnees op YouTube. Ze trad op met onder anderen Ronnie Flex, Broederliefde en Maan.</p>
+        <p><a class="btn btn--light" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="aanbevolen">Vraag nu je gratis proefles aan
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a></p>
+      </div>
+      <div class="bewijs" style="margin-top:0">
+        <figure class="reveal"><img src="img/petit-afro.webp" width="800" height="933" loading="lazy" alt="Anne-Roos en Petit Afro houden haar certificaat vast"><figcaption>Opgeleid door Petit Afro, de danser met 2,38 miljoen abonnees op YouTube</figcaption></figure>
+        <figure class="reveal" style="--i:1"><img src="img/vincent-vianen.webp" width="800" height="1006" loading="lazy" alt="Anne-Roos met een groep dansers en choreograaf Vincent Vianen"><figcaption>Danste in de groep van choreograaf Vincent Vianen</figcaption></figure>
+        <figure class="reveal" style="--i:2"><img src="img/udo.webp" width="800" height="1067" loading="lazy" alt="Anne-Roos met een beker voor het bord van de UDO European Championships"><figcaption>Met een beker op de UDO European Championships</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privélessen -->
+  <section class="section on-paper" id="privelessen">
+    <div class="wrap opbouw">
+      <div class="kolom reveal">
+        <h2>Privélessen: 100% aandacht, 150% groei</h2>
+        <p class="lead">Wil jij nóg sneller groeien? Boek een privéles van 45 of 90 minuten.</p>
+        <ul class="feiten">
+          <li>Volledige 1-op-1 aandacht</li>
+          <li>Focus op jouw stijl, techniek en performance</li>
+          <li>€ 20 voor 45 minuten, € 40 voor 90 minuten</li>
+        </ul>
+        <blockquote class="quote">
+          <p>“Anne-Roos zag elk detail en maakte me in één sessie zekerder dan een maand in groepsles.”</p>
+          <cite>Kim, 20 jaar</cite>
+        </blockquote>
+        <a class="btn btn--dark" href="mailto:euphoriadance.m@gmail.com?subject=Privéles%20boeken" data-event="contact_click" data-method="email" data-plek="privéles">Mail voor een privéles
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <img class="staand reveal" style="--i:1" src="img/dertigplus.webp" width="900" height="1200" loading="lazy" alt="Anne-Roos en een leerling staan lachend in de studio voor het logo van Euphoria">
+    </div>
+  </section>
+
+  <!-- Zo ziet een dansles eruit -->
+  <section class="section on-ink" id="les">
+    <div class="wrap split">
+      <div class="split__kop reveal">
+        <h2>Zo ziet een dansles eruit</h2>
+        <a class="btn btn--light" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="dansles">Vraag nu je gratis proefles aan
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <ol class="stappen reveal" style="--i:1">
+        <li><h3>Warm-up vol energie</h3><p>Met muziek kom je los.</p></li>
+        <li><h3>Techniekblok</h3><p>Anne-Roos loopt langs en geeft je persoonlijke tips.</p></li>
+        <li><h3>Choreo build-up</h3><p>Stap voor stap bouw je met de groep een choreografie op.</p></li>
+        <li><h3>Spotlight-rounds</h3><p>In kleine groepjes laat je zien wat je hebt geleerd.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Vaste lessen -->
   <section class="section on-paper" id="rooster">
     <div class="wrap">
       <div class="section__head reveal">
-        <h2>Welke les past bij jou?</h2>
-        <p class="lead">Zes vaste lessen per week, op maandag, dinsdag, vrijdag en zaterdag. Kies je leeftijd en je ziet waar je kunt instappen. Bij elke les is je eerste keer gratis.</p>
+        <h2>Onze vaste lessen</h2>
+        <p class="lead">Op maandag-, dinsdag- en vrijdagavond en op zaterdag: afro, hiphop en moderne dans, voor alle leeftijden en niveaus. Of je nu net begint of al ervaring hebt, er is altijd een plek waar jij kunt groeien, stralen en vooral genieten. Kies je leeftijd en claim je gratis proefles.</p>
       </div>
 
       <div class="filter reveal" role="group" aria-label="Filter het rooster op leeftijd">
@@ -591,143 +822,8 @@ p{text-wrap:pretty}
     </div>
   </section>
 
-  <!-- Dansstijlen -->
-  <section class="section on-paper" id="stijlen" style="padding-top:0">
-    <div class="wrap">
-      <div class="section__head reveal">
-        <h2>Afro, hiphop en moderne dans</h2>
-        <p class="lead">Anne-Roos is gespecialiseerd in deze drie stijlen. Weet je nog niet welke bij je past, dan kom je daar in je proefles achter.</p>
-      </div>
-      <div class="stijlen">
-        <article class="stijl stijl--afro reveal">
-          <img src="img/afro.webp" width="1100" height="733" loading="lazy" alt="Jonge dansers springen tijdens een afro-optreden op het podium">
-          <div class="stijl__txt">
-            <h3>Afro dance</h3>
-            <p>Afrikaanse ritmes en beats, expressief en vol vrijheid. Voor wie houdt van flow en power.</p>
-          </div>
-        </article>
-        <article class="stijl stijl--hiphop reveal" style="--i:1">
-          <img src="img/hiphop.webp" width="1200" height="800" loading="lazy" alt="Drie danseressen van Euphoria dansen hiphop tijdens een optreden op straat">
-          <div class="stijl__txt">
-            <h3>Hiphop</h3>
-            <p>Van footwork tot freestyle. Je leert de basis en ontwikkelt daarna je eigen stijl.</p>
-          </div>
-        </article>
-        <article class="stijl reveal" style="--i:2">
-          <img src="img/modern.webp" width="900" height="1125" loading="lazy" alt="Anne-Roos buigt achterover in een moderne dansbeweging">
-          <div class="stijl__txt">
-            <h3>Moderne dans</h3>
-            <p>Techniek en expressie. Je leert gevoel om te zetten in beweging, krachtig en kwetsbaar tegelijk.</p>
-          </div>
-        </article>
-        <a class="stijl reveal" style="--i:3" href="#tarieven">
-          <img src="img/prive.webp" width="900" height="1125" loading="lazy" alt="Danseres alleen op een donkere dansvloer">
-          <div class="stijl__txt">
-            <h3>Privéles</h3>
-            <p>Eén op één met Anne-Roos, 45 of 90 minuten, gericht op jouw stijl, techniek en performance.</p>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Zo ziet een les eruit -->
-  <section class="section on-ink" id="les">
-    <div class="wrap opbouw">
-      <div class="reveal">
-        <div class="video" data-video="FligvkKd5aU">
-          <button class="video__btn" type="button" aria-label="Speel de video van Anne-Roos af (YouTube)">
-            <img src="img/video-poster.webp" width="1280" height="720" loading="lazy" alt="Anne-Roos staat met haar arm omhoog in de dansstudio met houten vloer en spiegelwand">
-            <span class="video__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
-          </button>
-        </div>
-        <p class="video__cap">Anne-Roos vertelt hoe ze van dansen haar werk maakte. De video speelt af via YouTube.</p>
-      </div>
-      <div class="reveal" style="--i:1">
-        <h2>Zo ziet een les eruit</h2>
-        <ol class="stappen">
-          <li><h3>Warm-up</h3><p>Met muziek en energie kom je los.</p></li>
-          <li><h3>Techniekblok</h3><p>Anne-Roos loopt langs en geeft je persoonlijke tips.</p></li>
-          <li><h3>Choreo build-up</h3><p>Stap voor stap bouw je met de groep een choreografie op.</p></li>
-          <li><h3>Spotlight-rounds</h3><p>In kleine groepjes laat je zien wat je hebt geleerd, met een camera-moment.</p></li>
-          <li><h3>Compliment-circle</h3><p>Je gaat met een goed gevoel de deur uit.</p></li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <!-- Voor wie -->
-  <section class="section on-paper" id="voor-wie">
-    <div class="wrap">
-      <h2 class="sr-only">Voor wie zijn de lessen?</h2>
-      <div class="wie reveal">
-        <div>
-          <h3>Het podiumbeest</h3>
-          <p class="lead">Je hebt honger naar spotlights, wilt groeien en bent altijd met nieuwe moves bezig.</p>
-        </div>
-        <div>
-          <h3>De stille groeier</h3>
-          <p class="lead">Je bent wat stiller, droomt van de dansvloer en zoekt een veilige plek om te stralen.</p>
-        </div>
-      </div>
-      <ul class="beloftes reveal">
-        <li>Zero-judgement zone</li>
-        <li>Kleine groepen en persoonlijke aandacht</li>
-        <li>Glimlachgarantie: dansplezier staat op 1, techniek volgt vanzelf</li>
-        <li>Coaching met oprechte complimenten</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- Shows -->
-  <section class="section on-paper" id="shows" style="padding-top:0">
-    <div class="wrap shows__head reveal">
-      <div>
-        <h2>Je staat ook op het podium</h2>
-        <p class="lead">Met de groep treed je op bij shows en evenementen. Wil je verder, dan doe je auditie voor het wedstrijdteam 2027-2028.</p>
-      </div>
-      <a class="link" href="https://euphoriadancemovement.nl/open-auditie/">Meer over de open auditie
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-    </div>
-    <div class="gallery" tabindex="0" aria-label="Foto's van optredens, scroll opzij voor meer">
-      <figure><img src="img/show-straat.webp" width="1400" height="934" loading="lazy" alt="Leerlingen van Euphoria dansen in een rij tijdens een optreden op een plein"><figcaption>Optreden met de leerlingen in het centrum</figcaption></figure>
-      <figure><img src="img/show-podium.webp" width="1200" height="793" loading="lazy" alt="Danseressen op een podium met gekleurd licht en publiek op de voorgrond"><figcaption>Op het podium, met publiek in de zaal</figcaption></figure>
-      <figure><img src="img/flashmob.webp" width="1400" height="934" loading="lazy" alt="Grote groep dansers in witte shirts midden in een winkelstraat"><figcaption>Met de hele groep de straat op</figcaption></figure>
-      <figure><img src="img/show-team.webp" width="1400" height="788" loading="lazy" alt="Het team van Euphoria zit op een trap tussen twee banners van de dansschool"><figcaption>Het team voor een optreden</figcaption></figure>
-    </div>
-  </section>
-
-  <!-- Anne-Roos -->
-  <section class="section on-ink" id="anne-roos">
-    <div class="wrap">
-      <div class="ar">
-        <div class="ar__foto reveal">
-          <img src="img/anne-roos.webp" width="900" height="1084" loading="lazy" alt="Portret van Anne-Roos Jutstra, oprichter van Euphoria Dance Movement">
-        </div>
-        <div class="ar__txt reveal" style="--i:1">
-          <h2>Les van Anne-Roos Jutstra</h2>
-          <p class="lead">Anne-Roos danst al sinds ze klein is. Ze stond op het podium met Ronnie Flex, Broederliefde, Frenna en Maan, danste voor het koninklijk paar en op het EK schaatsen, en presenteerde een Nike-collectie in een dansshow.</p>
-          <p>In 2025 opende ze haar eigen studio in Hoogeveen. Haar missie: danslessen op het niveau van de Randstad, hier in Hoogeveen, voor iedereen met passie voor dans.</p>
-          <blockquote class="quote">
-            <p>Dans is voor mij vrijheid, passie en verbinding. Dat gevoel wil ik met iedereen delen.</p>
-            <cite>Anne-Roos Jutstra</cite>
-          </blockquote>
-          <p><a class="link" href="https://euphoriadancemovement.nl/over-anne-roos/">Lees het verhaal van Anne-Roos
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a></p>
-        </div>
-      </div>
-      <div class="bewijs">
-        <figure class="reveal"><img src="img/petit-afro.webp" width="800" height="933" loading="lazy" alt="Anne-Roos en Petit Afro houden haar certificaat vast"><figcaption>Opgeleid door Petit Afro, de danser met 2,38 miljoen abonnees op YouTube</figcaption></figure>
-        <figure class="reveal" style="--i:1"><img src="img/vincent-vianen.webp" width="800" height="1006" loading="lazy" alt="Anne-Roos met een groep dansers en choreograaf Vincent Vianen"><figcaption>Danste in de groep van choreograaf Vincent Vianen</figcaption></figure>
-        <figure class="reveal" style="--i:2"><img src="img/udo.webp" width="800" height="1067" loading="lazy" alt="Anne-Roos met een beker voor het bord van de UDO European Championships"><figcaption>Met een beker op de UDO European Championships</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- Tarieven -->
-  <section class="section on-paper" id="tarieven">
+  <!-- Tarieven en studio -->
+  <section class="section on-paper" id="tarieven" style="padding-top:0">
     <div class="wrap">
       <div class="section__head reveal">
         <h2>Wat kost dansles?</h2>
@@ -744,53 +840,27 @@ p{text-wrap:pretty}
           </dl>
           <div class="geld__na">
             <p>Na je proefles schrijf je je in met het inschrijfformulier. Print het, vul het in en neem het mee naar je eerste les.</p>
-            <a class="btn btn--dark" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="tarieven">Boek je gratis proefles
+            <a class="btn btn--dark" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="tarieven">Vraag nu je gratis proefles aan
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
             <a class="link" href="inschrijfformulier-euphoria-dance-movement.pdf" download data-event="file_download" data-bestand="inschrijfformulier">Download het inschrijfformulier (pdf)</a>
           </div>
         </div>
-        <aside class="prive reveal" style="--i:1" aria-labelledby="prive-kop">
-          <img src="img/dertigplus.webp" width="900" height="1200" loading="lazy" alt="Anne-Roos en een leerling staan lachend in de studio voor het logo van Euphoria">
+        <aside class="prive reveal" style="--i:1" id="studio" aria-labelledby="studio-kop">
+          <img src="img/studio.webp" width="1280" height="720" loading="lazy" alt="De dansstudio van Euphoria met houten vloer, spiegelwand en paarse verlichting">
           <div class="prive__txt">
-            <h3 id="prive-kop">Privéles: 100% aandacht, 150% groei</h3>
-            <p>Eén op één met Anne-Roos werk je aan jouw stijl, techniek en performance. 45 minuten kost € 20, 90 minuten € 40. Je boekt per keer.</p>
-            <blockquote>
-              <p>“Anne-Roos zag elk detail en maakte me in één sessie zekerder dan een maand in groepsles.”</p>
-              <cite>Kim, 20 jaar</cite>
-            </blockquote>
-            <p><a class="link" href="mailto:euphoriadance.m@gmail.com?subject=Privéles%20boeken" data-event="contact_click" data-method="email" data-plek="privéles">Mail voor een privéles
+            <h3 id="studio-kop">De studio</h3>
+            <address>A.G. Bellstraat 53C06<br>7903 AD Hoogeveen</address>
+            <ul class="feiten">
+              <li>Gratis parkeren voor de deur</li>
+              <li>Paar minuten fietsen vanaf station Hoogeveen</li>
+              <li><a href="https://euphoriadancemovement.nl/dansschool-meppel/">20 minuten rijden vanuit Meppel</a></li>
+            </ul>
+            <p><a class="link" href="https://www.google.com/maps/dir/?api=1&destination=Euphoria+Dance+Movement+A.G.+Bellstraat+53C06+7903+AD+Hoogeveen" target="_blank" rel="noopener" data-event="route_click" data-plek="studio">Plan je route
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a></p>
           </div>
         </aside>
-      </div>
-    </div>
-  </section>
-
-  <!-- Studio -->
-  <section class="section on-paper" id="studio" style="padding-top:0">
-    <div class="wrap">
-      <div class="section__head reveal">
-        <h2>De studio aan de A.G. Bellstraat</h2>
-      </div>
-      <div class="studio reveal">
-        <div class="studio__fotos">
-          <img src="img/studio.webp" width="1280" height="720" loading="lazy" alt="De dansstudio van Euphoria met houten vloer, spiegelwand en paarse verlichting">
-          <img src="img/pand.webp" width="1280" height="720" loading="lazy" alt="Het pand aan de A.G. Bellstraat in Hoogeveen waar de studio zit">
-        </div>
-        <div class="studio__info">
-          <address>A.G. Bellstraat 53C06<br>7903 AD Hoogeveen</address>
-          <ul class="feiten">
-            <li>Spiegelwanden en muziek</li>
-            <li>Gratis parkeren voor de deur</li>
-            <li>Paar minuten fietsen vanaf station Hoogeveen</li>
-            <li><a href="https://euphoriadancemovement.nl/dansschool-meppel/">20 minuten rijden vanuit Meppel</a></li>
-          </ul>
-          <a class="btn btn--dark" href="https://www.google.com/maps/dir/?api=1&destination=Euphoria+Dance+Movement+A.G.+Bellstraat+53C06+7903+AD+Hoogeveen" target="_blank" rel="noopener" data-event="route_click" data-plek="studio">Plan je route
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </div>
       </div>
     </div>
   </section>
@@ -840,7 +910,7 @@ p{text-wrap:pretty}
       <div class="slot__in reveal">
         <h2>Kom een les meedansen</h2>
         <p class="lead">Je eerste les is gratis. Kies een les uit het rooster en boek je plek.</p>
-        <a class="btn btn--light" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="slot">Boek je gratis proefles
+        <a class="btn btn--light" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="slot">Vraag nu je gratis proefles aan
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
         <p class="slot__alt">
@@ -900,7 +970,7 @@ p{text-wrap:pretty}
 </footer>
 
 <div class="sticky-cta">
-  <a class="btn btn--light" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="vaste_knop">Boek je gratis proefles
+  <a class="btn btn--light" href="https://euphoriadancemovement.trainin.app/checkout/PQORXJ" target="_blank" rel="noopener" data-event="generate_lead" data-method="proefles_boeken" data-plek="vaste_knop">Vraag nu je gratis proefles aan
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
   </a>
 </div>
